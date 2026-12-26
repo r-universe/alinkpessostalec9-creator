@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/alinkpessostalec9-creator/alinkpessostalec9-creator.r-universe.dev
 	branch = HEAD
+[submodule "autoreportr"]
+	path = autoreportr
+	url = https://github.com/alinkpessostalec9-creator/autoreportr
